@@ -1,11 +1,11 @@
 services:
   frontend:
     image: node:26
-    user: 1000:1000
+    user: "1000:1000"
     container_name: frontend-bit-bit
-    working_dir: /app/frontend
+    working_dir: /frontend
     volumes:
-      - app:/frontend
+      - ./frontend:/frontend
     ports: 
       - "5173:5173"
     tty: true
@@ -13,15 +13,12 @@ services:
 
   backend:
     image: node:26
-    user: 1000:1000
+    user: "1000:1000"
     container_name: backend-bit-bit
-    working_dir: /app/backend
+    working_dir: /backend
     volumes:
-      - app:/backend
+      - ./backend:/backend
     ports: 
       - "3000:3000"
     tty: true
     stdin_open: true
-
-volumes:
-  app:
