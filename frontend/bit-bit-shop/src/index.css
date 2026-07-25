@@ -1,1 +1,47 @@
 @import "tailwindcss";
+
+body {
+  background-color: #fff;
+}
+
+@theme {
+  --color-primaria-50: oklch(97.6% 0.013 233.7);
+  --color-primaria-100: oklch(94.8% 0.031 231.3);
+  --color-primaria-200: oklch(90.8% 0.055 231.5);
+  --color-primaria-300: oklch(85.7% 0.089 228.8);
+  --color-primaria-400: oklch(78.9% 0.125 233.9);
+  --color-primaria-500: oklch(71.4% 0.154 243.7);
+  --color-primaria-600: oklch(63.9% 0.175 251.3);
+  --color-primaria-700: oklch(57.2% 0.177 255.2);
+  --color-primaria-800: oklch(49.2% 0.149 256.2);
+  --color-primaria-900: oklch(43.3% 0.114 253.9);
+  --color-primaria-950: oklch(35.9% 0.087 255.5);
+
+  --color-secundaria-50: oklch(97.6% 0.011 243.7);
+  --color-secundaria-100: oklch(94.8% 0.024 244.1);
+  --color-secundaria-200: oklch(89.4% 0.051 236.6);
+  --color-secundaria-300: oklch(81.3% 0.094 234.8);
+  --color-secundaria-400: oklch(72.4% 0.134 237.3);
+  --color-secundaria-500: oklch(60.9% 0.136 241);
+  --color-secundaria-600: oklch(55.7% 0.138 245.2);
+  --color-secundaria-700: oklch(47.4% 0.119 246.3);
+  --color-secundaria-800: oklch(42.3% 0.098 244.2);
+  --color-secundaria-900: oklch(37.6% 0.083 244.4);
+  --color-secundaria-950: oklch(28.4% 0.061 246.3);
+
+  --color-terciaria-50: oklch(98.2% 0.016 79.4);
+  --color-terciaria-100: oklch(95.8% 0.038 80);
+  --color-terciaria-200: oklch(90.6% 0.072 74.8);
+  --color-terciaria-300: oklch(84.5% 0.115 70.6);
+  --color-terciaria-400: oklch(76.7% 0.153 60.1);
+  --color-terciaria-500: oklch(71.7% 0.177 51.7);
+  --color-terciaria-600: oklch(65.3% 0.186 43.9);
+  --color-terciaria-700: oklch(55.9% 0.166 40.9);
+  --color-terciaria-800: oklch(47.5% 0.137 39.5);
+  --color-terciaria-900: oklch(41.3% 0.111 40.6);
+  --color-terciaria-950: oklch(26.9% 0.071 39);
+}
+
+#botaoSubmit:hover{
+  background-color: var(--color-primaria-800);
+}
